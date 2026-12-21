@@ -3,3 +3,4 @@ numpy
 pandas
 matplotlib.pyplot
 plotly
+scikit-learn
