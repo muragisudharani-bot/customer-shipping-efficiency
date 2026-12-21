@@ -20,7 +20,7 @@ st.markdown("Interactive logistics dashboard analyzing route performance, region
 st.cache_data
 def load_data():
     #Replace 'shipping_data.csv' with your actual dataset path
-    df=pd.read_csv(r"E:\unifiedproject\Nassau Candy Distributor.csv") 
+    df=pd.read_csv(r"Nassau Candy Distributor.csv") 
 
 
     #Ensure date columns are parsed properly(adjust column names if needed)
